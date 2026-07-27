@@ -15,7 +15,7 @@ Reverse-engineered from `dashcam.tesla.com`:
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.9+
 - A Tesla account with 2026.20+ firmware
 - A Bearer token from [dashcam.tesla.com](https://dashcam.tesla.com) (instructions below)
 

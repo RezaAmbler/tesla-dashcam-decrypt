@@ -23,6 +23,8 @@ Getting your auth token:
   - Or: DevTools → Network → any /api/ request → Headers → Authorization: Bearer <TOKEN>
 """
 
+from __future__ import annotations
+
 import argparse
 import base64
 import hashlib
