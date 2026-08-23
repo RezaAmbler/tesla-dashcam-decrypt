@@ -300,6 +300,10 @@ def remux_mp4(src: Path, dst: Path) -> None:
             "copy",
             "-movflags",
             "faststart",
+            # dst is a ".<name>.mp4.remuxing" temp file, so ffmpeg cannot infer
+            # the container from its extension -- name it explicitly.
+            "-f",
+            "mp4",
             str(dst),
         ],
         check=True,
